@@ -1,11 +1,11 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v9.0",
+    "name": ".NETCoreApp,Version=v10.0",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v9.0": {
+    ".NETCoreApp,Version=v10.0": {
       "DeckSettingsCLI/1.0.0": {
         "dependencies": {
           "DeckSettings": "1.0.0",
@@ -18,7 +18,7 @@
       },
       "AngleSharp/1.4.0": {
         "runtime": {
-          "lib/net8.0/AngleSharp.dll": {
+          "lib/net10.0/AngleSharp.dll": {
             "assemblyVersion": "1.4.0.0",
             "fileVersion": "1.4.0.0"
           }
@@ -29,7 +29,7 @@
           "AngleSharp": "1.4.0"
         },
         "runtime": {
-          "lib/net9.0/HowLongToBeatScraper.dll": {
+          "lib/net10.0/HowLongToBeatScraper.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -445,7 +445,7 @@
           "SQLitePCLRaw.core": "2.1.10"
         },
         "runtime": {
-          "lib/net6.0-windows7.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
+          "lib/net6.0/SQLitePCLRaw.provider.e_sqlite3.dll": {
             "assemblyVersion": "2.1.10.2445",
             "fileVersion": "2.1.10.2445"
           }
@@ -458,7 +458,7 @@
           "protobuf-net": "3.2.56"
         },
         "runtime": {
-          "lib/net8.0/SteamKit2.dll": {
+          "lib/net10.0/SteamKit2.dll": {
             "assemblyVersion": "3.4.0.0",
             "fileVersion": "3.4.0.0"
           }
@@ -466,9 +466,17 @@
       },
       "System.IO.Hashing/10.0.1": {
         "runtime": {
-          "lib/net9.0/System.IO.Hashing.dll": {
+          "lib/net10.0/System.IO.Hashing.dll": {
             "assemblyVersion": "10.0.0.1",
             "fileVersion": "10.0.125.57005"
+          }
+        }
+      },
+      "System.Security.Cryptography.ProtectedData/8.0.0": {
+        "runtime": {
+          "lib/net8.0/System.Security.Cryptography.ProtectedData.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.23.53103"
           }
         }
       },
@@ -489,7 +497,8 @@
           "Newtonsoft.Json": "13.0.3",
           "SQLitePCLRaw.bundle_e_sqlite3": "2.1.10",
           "SixLabors.ImageSharp": "3.1.12",
-          "SteamKit2": "3.4.0"
+          "SteamKit2": "3.4.0",
+          "System.Security.Cryptography.ProtectedData": "8.0.0"
         },
         "runtime": {
           "DeckSettings.dll": {
@@ -743,6 +752,13 @@
       "sha512": "sha512-Dy6ULPb2S0GmNndjKrEIpfibNsc8+FTOoZnqygtFDuyun8vWboQbfMpQtKUXpgTxokR5E4zFHETpNnGfeWY6NA==",
       "path": "system.io.hashing/10.0.1",
       "hashPath": "system.io.hashing.10.0.1.nupkg.sha512"
+    },
+    "System.Security.Cryptography.ProtectedData/8.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+TUFINV2q2ifyXauQXRwy4CiBhqvDEDZeVJU7qfxya4aRYOKzVBpN+4acx25VcPB9ywUN6C0n8drWl110PhZEg==",
+      "path": "system.security.cryptography.protecteddata/8.0.0",
+      "hashPath": "system.security.cryptography.protecteddata.8.0.0.nupkg.sha512"
     },
     "ZstdSharp.Port/0.8.7": {
       "type": "package",
