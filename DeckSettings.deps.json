@@ -1,11 +1,11 @@
 {
   "runtimeTarget": {
-    "name": ".NETCoreApp,Version=v9.0",
+    "name": ".NETCoreApp,Version=v10.0",
     "signature": ""
   },
   "compilationOptions": {},
   "targets": {
-    ".NETCoreApp,Version=v9.0": {
+    ".NETCoreApp,Version=v10.0": {
       "DeckSettings/1.0.0": {
         "dependencies": {
           "Codepotatoes.Scraper.HowLongToBeat": "1.3.2",
@@ -23,7 +23,7 @@
       },
       "AngleSharp/1.4.0": {
         "runtime": {
-          "lib/net8.0/AngleSharp.dll": {
+          "lib/net10.0/AngleSharp.dll": {
             "assemblyVersion": "1.4.0.0",
             "fileVersion": "1.4.0.0"
           }
@@ -34,7 +34,7 @@
           "AngleSharp": "1.4.0"
         },
         "runtime": {
-          "lib/net9.0/HowLongToBeatScraper.dll": {
+          "lib/net10.0/HowLongToBeatScraper.dll": {
             "assemblyVersion": "1.0.0.0",
             "fileVersion": "1.0.0.0"
           }
@@ -455,7 +455,7 @@
           "protobuf-net": "3.2.56"
         },
         "runtime": {
-          "lib/net8.0/SteamKit2.dll": {
+          "lib/net10.0/SteamKit2.dll": {
             "assemblyVersion": "3.4.0.0",
             "fileVersion": "3.4.0.0"
           }
@@ -463,7 +463,7 @@
       },
       "System.IO.Hashing/10.0.1": {
         "runtime": {
-          "lib/net9.0/System.IO.Hashing.dll": {
+          "lib/net10.0/System.IO.Hashing.dll": {
             "assemblyVersion": "10.0.0.1",
             "fileVersion": "10.0.125.57005"
           }
